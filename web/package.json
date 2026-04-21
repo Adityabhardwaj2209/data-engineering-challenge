@@ -1,0 +1,51 @@
+{
+  "name": "b2b-marketplace-3d-website",
+  "version": "1.0.0",
+  "description": "Interactive 3D website showcasing B2B marketplace data engineering project",
+  "main": "index.html",
+  "scripts": {
+    "start": "python server.py",
+    "start:node": "npx http-server -p 8000 -c-1",
+    "dev": "python server.py --port 3000",
+    "build": "echo 'Build process would be implemented here'",
+    "test": "echo 'Tests would be implemented here'",
+    "lint": "echo 'Linting would be implemented here'"
+  },
+  "keywords": [
+    "3d",
+    "visualization",
+    "data-engineering",
+    "threejs",
+    "gsap",
+    "chartjs",
+    "interactive",
+    "animations",
+    "webgl",
+    "cyberpunk"
+  ],
+  "author": "Data Engineering Challenge",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/data-engineering-challenge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/data-engineering-challenge/issues"
+  },
+  "homepage": "https://github.com/your-username/data-engineering-challenge#readme",
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Firefox versions",
+    "last 2 Safari versions",
+    "last 2 Edge versions"
+  ]
+}
